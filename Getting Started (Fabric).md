@@ -17,7 +17,7 @@ dependencies {
   modRuntime "mcp.mobius.waila:wthit:fabric-${wthitVersion}"
 }
 ```
-#### Why compiling against the API?
+### Why compiling against the API?
 When you compile against the full jar and use non API classes, your mod could break any time WTHIT updates.
 On the other hand, the API jar is guaranteed to be stable. No breaking changes without deprecation time.
 
